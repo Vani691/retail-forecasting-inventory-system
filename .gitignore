@@ -1,0 +1,24 @@
+# Virtual Environment
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE Settings
+.vscode/
+
+# Data Files (Keep the folders, but ignore the heavy CSVs inside them)
+data/raw/*.csv
+data/processed/*.csv
+
+# Machine Learning Models (Heavy binary files)
+models/*.pkl
+models/*.joblib
+models/*.h5
+
+# Output Logs / Temporary Files
+outputs/
+.DS_Store
